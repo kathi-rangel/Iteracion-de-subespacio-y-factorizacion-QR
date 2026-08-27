@@ -1,0 +1,13 @@
+# Compiled binaries
+*.o
+*.out
+qr_solver
+subespacio
+
+# Program output files
+sol.txt
+eigenvalores.txt
+
+# OS files
+.DS_Store
+Thumbs.db
